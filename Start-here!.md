@@ -17,7 +17,7 @@ To get started, please go through the checklist below:
    - [ ] If you need to make any changes, stage-commit-push and notice that all the checks will run again.
    - [ ] If everything looks good, click the "Squash and merge" button. You can optionally edit the commit message that will be used when the branch is merged into `main`.
    - [ ] Note that your branch will now be deleted automatically.
-- [ ] Pick an issue with the label **good first issue**, add some code and create another PR!
+- [ ] [Pick an issue](https://github.com/middleburygcl/vortex/issues) with the label **good first issue**, add some code and create another PR!
 
 ### Using `git` and creating your first Pull Request (PR)
 
@@ -67,7 +67,7 @@ Now, navigate to the [`vortex` repository on GitHub](https://github.com/middlebu
 
 #### Getting recent changes from `vortex` and starting a new branch
 
-Whenever you want start a new branch, first checkout the `main` branch and get the latest changes (from the remote repository):
+Whenever you want to start a new branch, first checkout the `main` branch and get the latest changes (from the remote repository):
 
 ```sh
 git checkout main
