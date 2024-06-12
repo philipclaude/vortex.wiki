@@ -29,7 +29,7 @@ Assuming you have cloned the repository, the first step is to create a branch. W
 git checkout -b name-add-contributor
 ```
 
-Open the `README.md` file (e.g. in VS Code). Scroll to the bottom and add your name to list of contributors. You can link it to your GitHub profile, add an emoji, etc. Save your changes and now we'll follow the **add-commit-push** steps. This is the general workflow for saving your changes in the repository: `add`, `commit` and `push`.
+Open the `README.md` file (e.g. in VS Code). Scroll to the bottom and add your name somewhere in the middle of the list of contributors (with a link to your GitHub profile) - don't add your name to the beginning or end of the list. Save your changes and now we'll follow the **add-commit-push** steps. This is the general workflow for saving your changes in the repository: `add`, `commit` and `push`.
 
 The first step is to tell `git` that we want to "stage" our changes for the next commit. This is done with the `add` subcommand:
 
