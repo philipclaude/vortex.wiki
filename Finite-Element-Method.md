@@ -86,16 +86,16 @@ Now, $\psi_e$ is also a linear function across the edge. The basis functions for
 Let's now derive the volume terms. We don't directly know the gradient of the solution within an element (which we need to compute $\nabla \phi_{\kappa}$ and $\nabla \psi_{\kappa}$), but we do know the gradient in the "reference" space of the element. This is the space where the basis functions are defined. Therefore, to calculate the gradient $\nabla\psi_\kappa$, we can use the chain rule (subscripts denote differentiation with respect to those variables):
 
 ```math
-\nabla\psi_\kappa =  \nabla_{\boldsymbol{\xi}} \psi \nabla_{\vec{x}} \vec{\xi} = \nabla_{\boldsymbol{\xi}} \psi\ J_\kappa^{-1} .
+\nabla\psi_\kappa =  \nabla_{\vec{\xi}} \psi \nabla_{\vec{x}} \vec{\xi} = \nabla_{\vec{\xi}} \psi\ J_\kappa^{-1} .
 ```
 
 where we have denoted $J_{\kappa}$ to be the *Jacobian* of the transformation from the canonical right triangle to the physical triangle (we'll revisit how to calculate this matrix later on). Note that we analytically know the derivative of the basis functions in the reference space (i.e. with respect to $\xi$ and $\eta$):
 
 ```math
-  \nabla_{\boldsymbol{\xi}}\psi_\kappa = \left[ \begin{array}{rr} -1 & - 1 \\ 1 & 0 \\ 0 & 1 \end{array}\right].
+  \nabla_{\vec{\xi}}\psi_\kappa = \left[ \begin{array}{rr} -1 & - 1 \\ 1 & 0 \\ 0 & 1 \end{array}\right].
 ```
 
-  Each row of this 3x2 matrix represents a particular basis function, and each colum represents differentiation with respect to $\boldsymbol{\xi} = (\xi,\eta)$.
+  Each row of this 3x2 matrix represents a particular basis function, and each colum represents differentiation with respect to $\vec{\xi} = (\xi,\eta)$.
 
 Let us represent the solution within triangle $`\kappa`$ in vector form:
 
@@ -138,7 +138,7 @@ J_{\kappa} = \left[\begin{array}{cc} (x_{b} - x_{a}) & (x_{c} - x_{a})  \\
 
 b. Calculate the 2x2 inverse of the Jacobian: $J_{\kappa}^{-1}$.
 
-c. Calculate the 3x2 matrix representing the gradient of $\psi$: $G = \nabla_{\boldsymbol{\xi}} \psi\ J_\kappa^{-1}$.
+c. Calculate the 3x2 matrix representing the gradient of $\psi$: $G = \nabla_{\vec{\xi}} \psi\ J_\kappa^{-1}$.
 
 d. Calculate the 3x3 matrix: $M = \frac{1}{2} G G^T \det(J_\kappa)$.
 
