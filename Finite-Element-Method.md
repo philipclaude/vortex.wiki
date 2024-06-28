@@ -138,7 +138,7 @@ J_{\kappa} = \left[\begin{array}{cc} (x_{b} - x_{a}) & (x_{c} - x_{a})  \\
 
 b. Calculate the 2x2 inverse of the Jacobian: $J_{\kappa}^{-1}$.
 
-c. Calculate the 3x2 matrix representing the gradient of $\psi$: $G = \nabla_{\vec{\xi}} \psi\ J_\kappa^{-1}$.
+c. Calculate the 3x2 matrix representing the gradient of $\psi$: $G = \widetilde{\nabla} \psi\ J_\kappa^{-1}$.
 
 d. Calculate the 3x3 matrix: $M = \frac{1}{2} G G^T \det(J_\kappa)$.
 
