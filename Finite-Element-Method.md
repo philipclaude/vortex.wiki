@@ -28,7 +28,7 @@ For our model problem, we will specify Neumann boundary conditions, which amount
 
 In other problems, the PDE or boundary conditions might be different. You can even have a right-hand side in the PDE, but that will complicate our implementation a little bit.
 
-![](../images/circle-fem.png)
+![](https://gitlab.com/csci422-s22/flux-base/-/raw/main/notes/images/circle-fem.png)
 
 #### The Finite Element Method
 
