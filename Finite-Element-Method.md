@@ -83,16 +83,16 @@ Now, $\psi_e$ is also a linear function across the edge. The basis functions for
 
 ($\vert| e \rvert|$ is the length of edge $e$). This adds a right-hand-side term for the equations of any vertex that touches the edge $e$. The same derivation applies to the inflow boundary $\mathcal{B}_{\mathrm{inflow}}$, but the sign is different because the normal vector points to the left.
 
-Let's now derive the volume terms. We don't directly know the gradient of the solution within an element (which we need to compute $\nabla \phi_{\kappa}$ and $\nabla \psi_{\kappa}$), but we do know the gradient in the "reference" space of the element. This is the space where the basis functions are defined. Therefore, to calculate the gradient $\nabla\psi_\kappa$, we can use the chain rule (subscripts denote differentiation with respect to those variables):
+Let's now derive the volume terms. We don't directly know the gradient of the solution within an element (which we need to compute $\nabla \phi_{\kappa}$ and $\nabla \psi_{\kappa}$), but we do know the gradient in the "reference" space of the element. This is the space where the basis functions are defined. Therefore, to calculate the gradient $\nabla\psi_\kappa$, we can use the chain rule ($\widetilde{\nabla}$ denotes the gradient in the reference space):
 
 ```math
-\nabla\psi_\kappa =  \nabla_{\vec{\xi}} \psi \nabla_{\vec{x}} \vec{\xi} = \nabla_{\vec{\xi}} \psi\ J_\kappa^{-1} .
+\nabla\psi_\kappa =  \widetilde{\nabla} \psi \nabla \vec{\xi} = \widetilde{\nabla} \psi\ J_\kappa^{-1} .
 ```
 
 where we have denoted $J_{\kappa}$ to be the *Jacobian* of the transformation from the canonical right triangle to the physical triangle (we'll revisit how to calculate this matrix later on). Note that we analytically know the derivative of the basis functions in the reference space (i.e. with respect to $\xi$ and $\eta$):
 
 ```math
-  \nabla_{\vec{\xi}}\psi_\kappa = \left[ \begin{array}{rr} -1 & - 1 \\ 1 & 0 \\ 0 & 1 \end{array}\right].
+  \widetilde{\nabla}\psi_\kappa = \left[ \begin{array}{rr} -1 & - 1 \\ 1 & 0 \\ 0 & 1 \end{array}\right].
 ```
 
   Each row of this 3x2 matrix represents a particular basis function, and each colum represents differentiation with respect to $\vec{\xi} = (\xi,\eta)$.
