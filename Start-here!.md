@@ -4,7 +4,7 @@ To get started, please go through the checklist below:
 
 - [ ] If you haven't previously added an SSH key to your GitHub account, follow the instructions for **[Generating a new SSH key](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent#generating-a-new-ssh-key)**. Then add your SSH key to your account using the instructions for **[Adding a new SSH key to your account](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/adding-a-new-ssh-key-to-your-github-account#adding-a-new-ssh-key-to-your-account)**.
 - [ ] Read through the main `README.md` file, run all the examples and visualize the resulting meshes. This step will take quite a while. Once you have one of the examples in **Example 9** running, go to the next step (since these examples take a few hours to run).
-- [ ] Create your first Pull Request (PR) by adding your name to the list of Contributors at the end of `README.md`. See the [section below for information on using `git`](https://github.com/middleburygcl/vortex/wiki/Start-here!#using-git-and-creating-your-first-pull-request-pr).
+- [ ] Create your first Pull Request (PR) by adding your name to the list of Contributors at the end of `README.md`. See the [section below for information on using `git`](https://github.com/philipclaude/vortex/wiki/Start-here!#using-git-and-creating-your-first-pull-request-pr).
    - [ ] In general, you should include three sections in each PR description: **Summary**, **Testing** and **TODO**. For your first PR, you can leave the **Testing** and **TODO** sections empty.
    - [ ] Request a review from someone.
    - [ ] Have a look at the "Files changed" tab and make sure the additions (+) and deletions (-) are what you're expecting.
@@ -17,7 +17,7 @@ To get started, please go through the checklist below:
    - [ ] If you need to make any changes, stage-commit-push and notice that all the checks will run again.
    - [ ] If everything looks good, click the "Squash and merge" button. You can optionally edit the commit message that will be used when the branch is merged into `main`.
    - [ ] Note that your branch will now be deleted automatically.
-- [ ] [Pick an issue](https://github.com/middleburygcl/vortex/issues) with the label **good first issue**, add some code and create another PR! This task can be done in parallel with the next one about running timing experiments.
+- [ ] [Pick an issue](https://github.com/philipclaude/vortex/issues) with the label **good first issue**, add some code and create another PR! This task can be done in parallel with the next one about running timing experiments.
 - [ ] I would also recommend running some timing experiments to (1) get a sense of how long it takes to run `vortex` on your computer and (2) to practice generating experimental results. This could include running some of the examples described in the README, saving the timing data and then plotting it (e.g. using `matplotlib`), usually on a log-log scale. I would recommend writing a script (perhaps a `Python` script) which calls the `vortex` executable for various inputs. Here are some experiments you can try:
     1. Time how long it takes to create a Voronoi diagram in a square and a sphere for various numbers of sites, i.e. run Examples 3 and 4 changing the `--n_points` parameter (maybe up to 10 million). The console output for these examples includes the time to create a Voronoi diagram and the time to build and query the kdtree to retrieve the nearest neighbors. Try to parse the output (within your script) to retrieve the data you want to plot.
     2. Similar to Experiment 1, but only use a sphere (Example 4). This time, however, compare how long it takes to calculate a Voronoi diagram (for various `--n_points`) when the point reordering method changes. In other words, compare `--reorder morton` and `--reorder none`, breaking down the nearest neighbor and Voronoi diagram calculation times.
@@ -67,7 +67,7 @@ git push
 git push --set-upstream origin name-add-contributor
 ```
 
-Now, navigate to the [`vortex` repository on GitHub](https://github.com/middleburygcl/vortex). GitHub will detect your recent push and will ask if you want to create a pull request (in the banner at the top). Click the "Compare and pull request" button and then go back to the list at the beginning of this Wiki page.
+Now, navigate to the [`vortex` repository on GitHub](https://github.com/philipclaude/vortex). GitHub will detect your recent push and will ask if you want to create a pull request (in the banner at the top). Click the "Compare and pull request" button and then go back to the list at the beginning of this Wiki page.
 
 #### Getting recent changes from `vortex` and starting a new branch
 
