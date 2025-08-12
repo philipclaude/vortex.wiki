@@ -1,5 +1,3 @@
-Welcome to using `ParaView`!
-
 ### Downloading `ParaView`
 `ParaView` can be used to visualize our vortex simulations after running them. It’s a great way to watch how `vortex` is handling specific simulation cases. Follow these steps to download and see your simulations on `ParaView`.
 
@@ -11,7 +9,8 @@ Welcome to using `ParaView`!
 
 ### Viewing Simulations on `ParaView`
 - [ ] Once you open it up, you should come to a screen like this: 
-<img width="1448" height="879" alt="Screenshot 2025-08-12 at 3 12 02 PM" src="https://github.com/user-attachments/assets/34a8004d-9eb4-44f0-ac25-fd7837413a0f" />
+<img width="1512" height="982" alt="Screenshot 2025-08-12 at 3 56 16 PM" src="https://github.com/user-attachments/assets/07c84371-a5b6-4ae2-b738-0fc408910bed" />
+
 
 - [ ] Normally our visualizing in `ParaView` happens after you've run your `vortex` simulation, so make sure you've done that before trying to visualize data.
 
