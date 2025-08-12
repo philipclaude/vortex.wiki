@@ -1,6 +1,6 @@
 Welcome to using `ParaView`!
 
-###Downloading `ParaView`
+### Downloading `ParaView`
 `ParaView` can be used to visualize our vortex simulations after running them. It’s a great way to watch how `vortex` is handling specific simulation cases. Follow these steps to download and see your simulations on `ParaView`.
 
 - [ ] Follow ([this link](https://www.paraview.org/download/)) to download `ParaView`. 
@@ -9,7 +9,7 @@ Welcome to using `ParaView`!
 
 - [ ] If you're on a mac and you get a warning about your computer not being able to open `ParaView`, run this command to bypass: `xattr -rd com.apple.quarantine /path/to/ParaView-6.0.0.app` (or whatever version of `ParaView` you have).
 
-###Viewing Simulations on `ParaView`
+### Viewing Simulations on `ParaView`
 - [ ] Once you open it up, you should come to a screen like this: 
 <img width="1448" height="879" alt="Screenshot 2025-08-12 at 3 12 02 PM" src="https://github.com/user-attachments/assets/34a8004d-9eb4-44f0-ac25-fd7837413a0f" />
 
@@ -35,7 +35,7 @@ Welcome to using `ParaView`!
 
 - [ ] Press the green play button at the top to watch and enjoy your simulation.
 
-###Using `ParaView`
+### Using `ParaView`
 - [ ] If you want to view your simulation before it's finished running, you can do that too. To refresh and see the new files, right click on your particles.vtk Group in the Pipeline Browser and hit `Reload Files`. You should see the max amount of files go up, and you can watch the new frames in the simulation. You can also rename your `.vtk` group in that dropdown menu.
 
 - [ ] If you want to reset your scale, hit this button: (Note that your scale may differ in different frames of the simulation, so be cognizant of where you set the values).
