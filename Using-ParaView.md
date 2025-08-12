@@ -9,7 +9,7 @@
 
 ### Viewing Simulations on `ParaView`
 - [ ] Once you open it up, you should come to a screen like this: 
-<img width="1528" height="700" alt="Screenshot 2025-08-12 at 3 57 05 PM" src="https://github.com/user-attachments/assets/5db722f9-f5ab-41cb-a274-64b322b2f40e" />
+<img width="1200" height="450" alt="Screenshot 2025-08-12 at 3 57 05 PM" src="https://github.com/user-attachments/assets/5db722f9-f5ab-41cb-a274-64b322b2f40e" />
 
 
 
