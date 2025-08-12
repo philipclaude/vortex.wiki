@@ -4,6 +4,7 @@
 - [ ] Click on the correct version depending on your computer and download.
 - [ ] If you're on a mac and you get a warning about your computer not being able to open `ParaView`, run this command to bypass: `xattr -rd com.apple.quarantine /path/to/ParaView-6.0.0.app` (or whatever version of `ParaView` you have).
 ### Viewing Simulations on `ParaView`
+
 - [ ] Once you open it up, you should come to a screen like this: 
 <img width="1200" height="450" alt="Screenshot 2025-08-12 at 3 57 05 PM" src="https://github.com/user-attachments/assets/5db722f9-f5ab-41cb-a274-64b322b2f40e" />
 - [ ] Normally our visualizing in `ParaView` happens after you've run your `vortex` simulation, so make sure you've done that before trying to visualize data.
