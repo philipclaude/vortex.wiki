@@ -29,5 +29,6 @@
 - [ ] If you have multiple simulations open, it might be helpful to right click on each `.vtk` group that you are not using and hit Ignore Time. This makes it so that `ParaView` will have the correct amount of frames for the simulation you're working on.
 - [ ] You can construct a histogram bar chart of values from your simulation by pressing this:
 <img width="42" height="35" alt="Screenshot 2025-08-12 at 3 45 25 PM" src="https://github.com/user-attachments/assets/9977d26c-b28c-448d-814e-177df43ac8b5" />
+
 - [ ] In order to view your simulation using `Delaunay triangulation`, navigate to Filters/Alphabetical/Delaunay 2D. You'll notice that you can now view the simulation using the `Surface` setting. 
      - [ ] In order to view each individual triangle, in the Properties tab change `Surface` to `Surface with Edges` and scroll in.
