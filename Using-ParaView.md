@@ -9,7 +9,8 @@
 
 ### Viewing Simulations on `ParaView`
 - [ ] Once you open it up, you should come to a screen like this: 
-<img width="1512" height="982" alt="Screenshot 2025-08-12 at 3 56 16 PM" src="https://github.com/user-attachments/assets/07c84371-a5b6-4ae2-b738-0fc408910bed" />
+<img width="1528" height="1012" alt="Screenshot 2025-08-12 at 3 57 05 PM" src="https://github.com/user-attachments/assets/5db722f9-f5ab-41cb-a274-64b322b2f40e" />
+
 
 
 - [ ] Normally our visualizing in `ParaView` happens after you've run your `vortex` simulation, so make sure you've done that before trying to visualize data.
