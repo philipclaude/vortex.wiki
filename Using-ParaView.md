@@ -7,7 +7,8 @@
 
 - [ ] Once you open it up, you should come to a screen like this: 
 
-<img width="1200" height="450" alt="Screenshot 2025-08-12 at 3 57 05 PM" src="https://github.com/user-attachments/assets/5db722f9-f5ab-41cb-a274-64b322b2f40e" />
+<img width="500" height="300" alt="Screenshot 2025-08-12 at 4 02 40 PM" src="https://github.com/user-attachments/assets/4deea830-b7ee-487f-84c3-01d4be21e4d8" />
+
 
 - [ ] Normally our visualizing in `ParaView` happens after you've run your `vortex` simulation, so make sure you've done that before trying to visualize data.
 - [ ] After you've run the simulation, you're going to navigate to the output file directory (whatever folder you put in after `--output` when you ran). By first clicking on this icon in the top left corner:
