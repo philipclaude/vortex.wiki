@@ -1,5 +1,7 @@
-### Downloading `ParaView`
 `ParaView` can be used to visualize our vortex simulations after running them. It’s a great way to watch how `vortex` is handling specific simulation cases. Follow these steps to download and see your simulations on `ParaView`.
+
+### Downloading `ParaView`
+
 - [ ] Follow [this link](https://www.paraview.org/download/) to download `ParaView`. 
 - [ ] Click on the correct version depending on your computer and download.
 - [ ] If you're on a mac and you get a warning about your computer not being able to open `ParaView`, run this command to bypass: `xattr -rd com.apple.quarantine /path/to/ParaView-6.0.0.app` (or whatever version of `ParaView` you have).
