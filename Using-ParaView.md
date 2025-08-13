@@ -8,7 +8,7 @@
 ### Viewing Simulations on `ParaView`
 
 - [ ] Once you open it up, you should come to a screen like this: 
-<img width="500" height="300" alt="Screenshot 2025-08-12 at 4 02 40 PM" src="https://github.com/user-attachments/assets/4deea830-b7ee-487f-84c3-01d4be21e4d8" />
+<img width="700" height="400" alt="Screenshot 2025-08-12 at 4 02 40 PM" src="https://github.com/user-attachments/assets/4deea830-b7ee-487f-84c3-01d4be21e4d8" />
 
 
 - [ ] Normally our visualizing in `ParaView` happens after you've run your `vortex` simulation, so make sure you've done that before trying to visualize data.
@@ -25,7 +25,7 @@
 
 - [ ] Change these to Height (or Relative or Potential Vorticity, depending on what you want to see) and Point Gaussian.
 - [ ] You should now see the first frame of your simulation! This is what it looks like for the `Galewsky` simulation.
-<img width="700" height="480" alt="Screenshot 2025-08-13 at 8 53 40 AM" src="https://github.com/user-attachments/assets/a879a1d6-bacd-4ccc-9ff4-9f83ca9da3b5" />
+<img width="700" height="400" alt="Screenshot 2025-08-13 at 8 53 40 AM" src="https://github.com/user-attachments/assets/a879a1d6-bacd-4ccc-9ff4-9f83ca9da3b5" />
 
 
 - [ ] Press the green play button at the top to watch and enjoy your simulation.
